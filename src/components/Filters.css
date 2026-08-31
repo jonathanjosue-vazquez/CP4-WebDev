@@ -31,6 +31,7 @@
   background: var(--color-bg);
   font-size: 0.9rem;
   color: var(--color-text);
+  width: 100%;
 }
 
 .filters-field input:focus,
@@ -44,14 +45,24 @@
   white-space: nowrap;
 }
 
+/* Responsividade Mobile e Tablets */
 @media (max-width: 900px) {
   .filters {
     grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 14px;
   }
   .filters-search {
     grid-column: 1 / -1;
   }
   .filters-reset {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 500px) {
+  .filters {
+    grid-template-columns: 1fr; /* Transforma todos os campos em 1 coluna no celular */
+    margin: 16px 0;
   }
 }

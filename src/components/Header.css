@@ -66,6 +66,28 @@
   padding: 0 4px;
 }
 
+/* Responsividade Mobile */
+@media (max-width: 600px) {
+  .header-inner {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .header-logo {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .header-title {
+    font-size: 1.15rem;
+  }
+
+  .header-tagline {
+    font-size: 0.72rem;
+  }
+}
+
 @media (max-width: 480px) {
   .header-cart-btn span:not(.header-cart-badge) {
     display: none;
