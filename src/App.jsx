@@ -136,7 +136,7 @@ export default function App() {
 
         <footer className="app-footer">
           <div className="container">
-            <p>EcoTrend — Projeto acadêmico (Checkpoint 04 · Web Development with JS)</p>
+            <p>© 2026 EcoTrend — Hello World</p>
           </div>
         </footer>
 
